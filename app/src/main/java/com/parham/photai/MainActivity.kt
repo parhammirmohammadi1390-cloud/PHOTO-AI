@@ -23,7 +23,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.AutoFixHigh
-import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Image as ImageIcon
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.RotateRight
@@ -120,7 +120,7 @@ private fun ParhamAiApp() {
             ) {
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.fillMaxWidth()) {
                     Button(onClick = { picker.launch("image/*") }, modifier = Modifier.weight(1f), enabled = !busy) {
-                        Icon(Icons.Default.Image, contentDescription = null)
+                        Icon(Icons.Default.ImageIcon, contentDescription = null)
                         Spacer(Modifier.width(6.dp))
                         Text("انتخاب عکس")
                     }
