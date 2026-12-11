@@ -146,7 +146,7 @@ private fun ParhamAiApp() {
                     val bitmap = edited
                     if (bitmap == null) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Icon(Icons.Default.Image, contentDescription = null, tint = Color(0xFF777B8B), modifier = Modifier.size(54.dp))
+                            Icon(Icons.Default.ImageIcon, contentDescription = null, tint = Color(0xFF777B8B), modifier = Modifier.size(54.dp))
                             Text("پیش‌نمایش عکس", color = Color(0xFFB7B8C2))
                             Text("انتخاب عکس از گالری", color = Color(0xFF777B8B), style = MaterialTheme.typography.bodySmall)
                         }
